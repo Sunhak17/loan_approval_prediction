@@ -1,4 +1,4 @@
-# 💳 Loan Approval Prediction System
+# 💳 Loan Approval Prediction Machine Learning + System
 
 A complete end-to-end data science and full-stack web application for predicting loan approvals using machine learning.
 
@@ -9,7 +9,6 @@ A complete end-to-end data science and full-stack web application for predicting
 This project demonstrates a practical implementation of:
 - **Machine Learning Pipeline**: Data exploration, preprocessing, modeling, and evaluation
 - **Full-Stack Web Application**: Flask backend API + React frontend interface
-- **Real-time Predictions**: Deployed model serving predictions through a REST API
 
 **Key Achievement**: 98.43% Model Accuracy with fair and interpretable decisions
 
@@ -100,7 +99,7 @@ npm start
 - **Target**: Loan_Status (Approved/Rejected)
 
 ### Step 2: Data Preprocessing
-- Cleaned dataset: 3,050 records (removed 143 with missing values)
+- Cleaned dataset:  2860 records (removed 332 with missing values)
 - Categorical encoded: Gender, Married, Education, Employment_Status, Property_Area
 - Numerical normalized: Income, Age, Loan_Amount, etc.
 
@@ -254,16 +253,5 @@ This project demonstrates:
 
 ---
 
-## 📞 Support
-
-**Issues or Questions?**
-- Check ML notebooks for detailed analysis
-- Backend logs available in Flask console
-- Frontend console in browser DevTools
-- API documentation in each endpoint
-
----
-
-**Project Status**: ✅ **APPROVED FOR DEPLOYMENT**
 
 *This project demonstrates a complete, production-ready loan approval prediction system suitable for financial institutions.*
